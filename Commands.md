@@ -2,7 +2,7 @@
 ##### ScritableMC Base Command
 | Command       | Alias         | Permission               |
 | ------------- | ------------- | ------------------------ |
-| `/scriptablemc menu`   | `/smc m`<br />`/smcm`       | `scriptablemc.menu` |
+| [`/scriptablemc menu`](https://github.com/astorks/ScriptableMC-Engine/wiki/ScriptableMC-Menu-Command)   | `/smc m`<br />`/smcm`       | `scriptablemc.menu` |
 | `/scriptablemc info`   | `/smc i`<br />`/smci`       | `scriptablemc.info` |
 | `/scriptablemc reload`   | `/smc rl`<br />`/smcrl`       | `scriptablemc.reload` |
 | `/scriptablemc version`   | `/smc v`<br />`/smcv`       | `scriptablemc.version` |
