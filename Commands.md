@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------------------ |
 | [`/scriptablemc menu`](https://github.com/astorks/ScriptableMC-Engine/wiki/ScriptableMC-Menu-Command)   | `/smc m`<br />`/smcm`       | `scriptablemc.menu` |
 | [`/scriptablemc info`](https://github.com/astorks/ScriptableMC-Engine/wiki/ScriptableMC-Info-Command)   | `/smc i`<br />`/smci`       | `scriptablemc.info` |
-| `/scriptablemc reload`   | `/smc rl`<br />`/smcrl`       | `scriptablemc.reload` |
+| [`/scriptablemc reload`](https://github.com/astorks/ScriptableMC-Engine/wiki/ScriptableMC-Reload-Command)   | `/smc rl`<br />`/smcrl`       | `scriptablemc.reload` |
 | `/scriptablemc version`   | `/smc v`<br />`/smcv`       | `scriptablemc.version` |
 
 ##### ScritableMC JavaScript Sub Command
