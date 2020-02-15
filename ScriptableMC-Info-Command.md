@@ -6,12 +6,9 @@
 - `/smci`
 
 ### Description
-Prints plugin version and GraalVM/GraalJS versions if available.
+Prints the main plugin version and all script engine versions.
 
 ### Example
-##### Running on JDK:
+##### Running multiple script engines:
 `/smc info`<br />
-![](https://i.imgur.com/WFSNN9r.png)
-##### Running on GraalVM:
-`/smc info`<br />
-...
+![](https://i.imgur.com/zqtV42d.png)
